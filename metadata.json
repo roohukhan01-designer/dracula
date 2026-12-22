@@ -1,0 +1,6 @@
+{
+  "name": "Football Arena",
+  "description": "Draft football legends, build your dream XI, compete in live 2D pitch matches, offline Pass & Play multiplayer, penalty shootouts, and knockout cups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
