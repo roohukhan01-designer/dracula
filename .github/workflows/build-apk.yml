@@ -28,7 +28,7 @@ jobs:
           yes | "$SDKMANAGER" --licenses || true
           echo "Checking Android SDK channels for API 37..."
           "$SDKMANAGER" --list --channel=3 | grep -E 'platforms;android-37|build-tools;37' || true
-          "$SDKMANAGER" --channel=3 "platforms;android-37" "build-tools;37.0.0"
+          "$SDKMANAGER" --channel=3 "platforms;android-37.0" "build-tools;37.0.0"
 
       - name: Make Gradle wrapper executable
         run: chmod +x ./gradlew
